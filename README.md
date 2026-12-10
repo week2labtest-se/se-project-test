@@ -11,3 +11,12 @@
 | How do we decide? | Discuss the available options and decide by majority vote. The Product Owner resolves ties on product priority; decisions affecting everyone’s workload or team rules should be discussed again until the team reaches agreement. |
 | What if someone can't finish a task? | Inform the Scrum Master and the assigned teammate as early as possible, preferably at least two days before the deadline. Explain the blocker, update the GitHub issue, and agree on a revised plan or task reassignment. |
 | What if someone stops contributing? | The Scrum Master privately checks in with the member to understand the situation and offer a reasonable way to re-engage. If the issue continues, discuss it as a team, document the attempts to resolve it, and inform the instructor. |
+
+## Definition of Done
+
+- [✔] Meets the acceptance criteria in the issue
+- [✔] Reviewed by at least one other team member
+- [✔] All tests pass
+- [✔] No passwords, tokens or personal data in the code
+- [✔] README or docs updated if anything changed
+- [✔] AI use recorded in AI_LOG.md
