@@ -1,6 +1,3 @@
-# Team weeklab2test-se
-- Lyncoln Luis G. Perez (@PerezLyncoln) - Product Owner,s Sprint 1
-
 ## Working Agreement
 
 | Question | Team agreement |
